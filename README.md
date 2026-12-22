@@ -60,4 +60,3 @@ likely limited by memory speed. The CPU and integrated GPU share one RAM stick,
 so the GPU gets no extra bandwidth. My tests don't show why Vulkan was slower
 than the CPU at writing.
 
-Built with AI help.
